@@ -1,6 +1,6 @@
 # Third-party notices
 
-Nobody Mobile eShop is an unofficial community project. Its [Source-Available License](LICENSE) covers the original project material controlled by Nobody221126. Third-party software and game content remain subject to their own terms.
+Nobody Mobile eShop is an unofficial community project. Third-party software and game content remain subject to their own terms.
 
 ## BepInEx
 
