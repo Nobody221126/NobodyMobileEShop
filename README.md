@@ -28,7 +28,13 @@ Use .NET 8 SDK and a game installation that already has generated BepInEx IL2CPP
 .\build.ps1 -GameDir 'X:\Path\To\Nobody'
 ```
 
-The test harness runs on .NET 8, and the plugin targets .NET 6. The install ZIP contains the mod DLL and this README. Game files, BepInEx, and generated interop assemblies are supplied by the user's installation.
+The test harness runs on .NET 8, and the plugin targets .NET 6. Game files, BepInEx, and generated interop assemblies are supplied by the user's installation.
+
+## Source, license, and third parties
+
+The source is public for inspection and auditing. The [Source-Available License](LICENSE) permits personal, non-commercial use of official releases and private local modifications. Redistribution, re-uploading, monetization, and public release of modified versions require prior written permission from Nobody221126.
+
+See the [third-party notices](THIRD_PARTY_NOTICES.md) for the licenses of BepInEx and Il2CppInterop and for the game and Unity notices.
 
 ## Development
 
