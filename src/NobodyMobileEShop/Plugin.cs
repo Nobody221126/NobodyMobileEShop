@@ -14,7 +14,7 @@ using Object = UnityEngine.Object;
 
 namespace NobodyMobileEShop;
 
-[BepInPlugin("com.nobodymobileeshop.plugin", "Nobody Mobile eShop", "0.1.4")]
+[BepInPlugin("com.nobodymobileeshop.plugin", "Nobody Mobile eShop", "1.0.0")]
 public sealed class Plugin : BasePlugin
 {
     internal static ManualLogSource Logger { get; private set; } = null!;

@@ -6,7 +6,7 @@ Open the game's **My Shop** dashboard from the phone in **Nobody - The Turnaroun
 
 1. Install [BepInEx 6 IL2CPP](https://docs.bepinex.dev/master/articles/user_guide/installation/unity_il2cpp.html) on a Windows copy of the game and run it once to generate the interop files.
 2. Close the game and back up your save.
-3. Download `NobodyMobileEShop-0.1.4.zip` from [Releases](https://github.com/Nobody221126/NobodyMobileEShop/releases) and extract it into the game folder.
+3. Download `NobodyMobileEShop-v1.0.0.zip` from [Releases](https://github.com/Nobody221126/NobodyMobileEShop/releases/tag/v1.0.0) and extract it into the game folder.
 4. Check that the plugin is at `BepInEx/plugins/NobodyMobileEShop.dll`.
 5. Load your save and tap the purple **eShop** icon on the phone's home screen.
 
