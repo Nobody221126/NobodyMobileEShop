@@ -30,7 +30,9 @@ Use .NET 8 SDK and a game installation that already has generated BepInEx IL2CPP
 
 The test harness runs on .NET 8, and the plugin targets .NET 6. Game files, BepInEx, and generated interop assemblies are supplied by the user's installation.
 
-## Third-party notices
+## License and third-party notices
+
+The [use and distribution terms](LICENSE) allow personal, non-commercial play, source inspection, and private local modifications. Ask the project maintainers for written permission before redistributing the mod, publishing modified versions, or using it commercially.
 
 See the [third-party notices](THIRD_PARTY_NOTICES.md) for the licenses of BepInEx and Il2CppInterop and for the game and Unity notices.
 
