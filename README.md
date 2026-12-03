@@ -14,7 +14,9 @@ The shortcut requires an active online shop and the game's PC dBay item check. I
 
 ## Compatibility and testing
 
-Tested on Windows with BepInEx `6.0.0-be.791` and the game build whose `GameAssembly.dll` SHA-256 begins with `881f05823ff3`. [Ship All](https://github.com/Nobody221126/NobodyOrderAutomation) is optional. A combined test used Ship All 1.1.0.
+**Compatible with [Ship All](https://github.com/Nobody221126/NobodyOrderAutomation).** Tested with Ship All `1.1.0`.
+
+Tested on Windows with BepInEx `6.0.0-be.791` and the game build whose `GameAssembly.dll` SHA-256 begins with `881f05823ff3`.
 
 The sandbox checks covered opening My Shop from both routes, the daily announcement, a Fund withdrawal, approval of one return, a one-hour livestream, and reopening eShop after a Ship All batch. The original dBay Goods and My orders views were also checked. Staff training was not separately tested. Game updates may change the interop APIs.
 
